@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="page2.css">
+        <script src="page2.js" defer></script>
+    </head>
+    <body align="center">
+        <div id="rain"></div>
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+            <div class="nav-logo">⬡ SHADOW FILES</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html"">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+
+        <h1>Restricted Access</h1>
+        <h1>Authorized personnel only</h1>
+
+        <div class="box">
+            <span class="box-badge">IDENT — FILE ACCESS</span>
+            <h2>Access requires identification.<br>Please enter your credentials, Detective.</h2>
+
+            <div class="input-group">
+                <label for="name">Detective Name</label>
+                <input type="text" id="name" placeholder="Enter your name...">
+            </div>
+
+            <div class="input-group">
+                <label for="passwd">Access Code</label>
+                <input type="password" id="passwd" placeholder="••••••••">
+            </div>
+
+            <p id="error"></p>
+            <button type="button" id="continue">▶ Enter the Shadows</button>
+        </div>
+
+        <div class="top-bar">
+            <button type="button" id="back" onclick="goBack()">← Leave the Scene</button>
+            <button id="goInscription" onclick="goInscription()">No account? Create one →</button>
+        </div>
+
+    </body>
+</html>

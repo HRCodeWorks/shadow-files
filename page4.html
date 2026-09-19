@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow Files</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="page4.css">
+</head>
+<body>
+    <div id="rain"></div>
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div>
+    <div class="corner corner-br"></div>
+
+    <nav>
+        <div class="nav-logo">⬡ SHADOW FILES</div>
+        <ul class="nav-links">
+            <li><a href="page1.html">Home</a></li>
+            <li><a href="page2.html">Login</a></li>
+            <li><a href="page3.html">Cases</a></li>
+            <li><a href="page4.html" class="nav-active">Stats</a></li>
+            <li><a href="leaderboard.html">Leaderboard</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="page-title">Global Statistics</h1>
+    <p class="page-sub">Live data from the Shadow Files network</p>
+
+    <!-- TOP 3 STAT CARDS -->
+    <div class="stat-grid">
+        <div class="stat-card">
+            <div class="stat-label">Active Investigators</div>
+            <div class="stat-val cream" id="statInvestigators">—</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Cases Available</div>
+            <div class="stat-val red" id="statCases">—</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Total Solved Cases</div>
+            <div class="stat-val green" id="statSolved">—</div>
+        </div>
+    </div>
+
+    <!-- CASE POPULARITY -->
+    <div class="section-title"><span class="dot"></span>Cases — Solve Rate</div>
+    <div class="case-list" id="caseList">
+        <div class="loading-txt">Accessing files&hellip;</div>
+    </div>
+
+    <div style="text-align:center; margin: 2rem 0 4rem">
+        <button name="back" onclick="window.location.href='page3.html'">Return to base</button>
+    </div>
+
+    <script src="page4.js" defer></script>
+</body>
+</html>

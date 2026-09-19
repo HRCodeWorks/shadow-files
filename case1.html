@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case.css">
+        <script src="case1.js"></script>
+    </head>
+    <body data-case-id="1">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+                <div class="nav-logo">⬡ Shadow Files</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <div class="img-wrapper">
+            <img src="fire.jpg" height="800" width="600" id="img-container">
+        </div>
+        <h2>Case 1: The Ember Lounge Arson</h2>
+        <p class="txt">On June 1st, just after closing, The Ember Lounge went up in flames. By the time firefighters broke in, they found only ash and the burned remains of Marcus Kent, the bar’s manager.
+
+            Arson investigators called the fire suspicious. Five people were at the bar that night. One of them knows the truth.</br>
+
+            Your mission: Solve the case by answering three critical questions: </br>
+
+            <ul id="list">
+                <li>Who started the fire?</li>
+                <li>What was their motive?</li>
+                <li>What key piece of evidence proves it?</Li>
+            </ul>
+        </p>
+        <h2>Crime Scene Report</h2>
+        <p class="txt">
+            <strong>Location:</strong> The Ember Lounge – trendy downtown cocktail bar.</br>
+
+            <strong>Fire Origin:</strong> Behind the bar, near the top-shelf liquor rack.</br>
+
+            <strong>Estimated Ignition Time:</strong> 1:08 a.m.</br>
+
+            <strong>Victim:</strong> Marcus Kent, 37. His burned remains were discovered near the back exit, keys fused in one hand.</br>
+
+            <strong>Investigator’s Note:</strong> “Heavy charring at the origin point indicates accelerant use. Evidence strongly suggests deliberate ignition.”
+        </p>
+        <h2>Witness Statements</h2>
+        <p class="txt">
+            <strong>Sasha Morgan (Bartender):</strong> “We closed up around 12:45. Marcus said he had to finish the books alone. He was nervous. Kept looking at the door. I left at 12:50, and he told me not to worry about him.”</br></br>
+
+            <strong>Jared Lin (Musician):</strong> “I was loading my gear out back. Saw Marcus arguing with a guy in a hoodie. They were close, yelling. I didn’t hear details. I didn’t want to get involved, so I just left.”</br></br>
+
+            <strong>Bianca Dale (Regular):</strong> “I was in the restroom when the lights flickered. Then the smoke hit. I panicked and ran. I didn't see anyone. I didn’t even grab my purse—I just ran.”</br></br>
+
+            <strong>Chris Hall (Ex-Employee):</strong> “Look, I showed up to get my final check. Marcus refused to face me. I didn’t even step inside. We hated each other, sure—but I’m not an arsonist.”</br></br>
+
+            <strong>Maya Ruiz (Waitress):</strong> “I stayed to help clean up. Marcus was jumpy. Kept saying he thought someone was following him. He was on edge. I left around 12:50. He insisted he'd finish alone.”</br></br>
+        </p>
+        <h2>Evidence Locker</h2>
+        <p class="txt">
+            <ul class="txt">
+                <li><strong>Bar Tab Printout:</strong> Printed at 12:46 a.m. Shows an unpaid tab under Chris Hall’s name, totaling $182. Marcus circled it with the note: “Settle this.”</li>
+                <li><strong>Security Still:</strong>Grainy black-and-white image from the back entrance camera, captured at 1:02 a.m. Shows a hooded figure re-entering through the rear door. Facial features obscured.</li>
+                <li><strong>Recovered Phone:</strong>Melted remains of Marcus’s phone. Data recovery pulled one unsent text, timestamped 1:03 a.m.: “He’s back. If anything happens, it’s him.”</li>
+            </ul>
+        </p>
+        <h2>Submit Your Solution</h2>
+        <fieldset>
+            <legend>Who started the fire?</legend>
+                <label class="option"><input type="radio" name="q1" value="1">Sasha Morgan (Bartender)</br></label>
+                <label class="option"><input type="radio" name="q1" value="2">Jared Lin (Musician)</br></label>
+                <label class="option"><input type="radio" name="q1" value="3">Bianca Dale (Regular)</br></label>
+                <label class="option"><input type="radio" name="q1" value="4">Chris Hall (Ex-Employee)</br></label>
+                <label class="option"><input type="radio" name="q1" value="5">Maya Ruiz (Waitress)</br></label>
+                <label class="option"><input type="radio" name="q1" value="6">Unknown hooded figure</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What was their motive?</legend>
+                <label class="option"><input type="radio" name="q2" value="1">Revenge over being fired by Marcus</br></label>
+                <label class="option"><input type="radio" name="q2" value="2">Insurance money scheme with the owner</br></label>
+                <label class="option"><input type="radio" name="q2" value="3">Jealousy over a relationship</br></label>
+                <label class="option"><input type="radio" name="q2" value="4">Cover‑up to destroy bookkeeping evidence</br></label>
+                <label class="option"><input type="radio" name="q2" value="5">Debt collection intimidation gone wrong</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What key piece of evidence proves it?</legend>
+                <label class="option"><input type="radio" name="q3" value="1">The circled &nbsp <strong>barr tab printout</strong> &nbsp under Chris Hall's name</br></label>
+                <label class="option"><input type="radio" name="q3" value="2">The grainy &nbsp <strong>security still</strong> &nbsp of a hooded figure</br></label>
+                <label class="option"><input type="radio" name="q3" value="3">The &nbsp <strong>unsent text</strong>&nbsp saying "He's back"</br></label>
+                <label class="option"><input type="radio" name="q3" value="4">Trace &nbsp <strong>accelerant</strong> &nbsp at the origin point</br></label>
+        </fieldset>
+        <button type="submit" id="sub" onclick="submit()"><strong>Submit Answers</strong></button>
+
+        <div id="overlay" >
+            <div id="result">
+                <h2 id="av"></h2>
+                <p id="note"></p>
+                <button id="back"></button>
+            </div>
+        </div>
+    </body>
+</html>

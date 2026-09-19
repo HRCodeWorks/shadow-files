@@ -1,0 +1,417 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #c8102e;
+    --red-glow: rgba(200, 16, 46, 0.5);
+    --red-dim: rgba(200, 16, 46, 0.15);
+    --cream: #e8dcc8;
+    --dark: #0a0a0f;
+    --card-bg: rgba(18, 14, 14, 0.85);
+    --green: #4caf82;
+}
+
+body {
+    background: #0a0a0f;
+    font-family: 'Special Elite', cursive;
+    color: #e8dcc8;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ── Bruit de fond ── */
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    background-size: 200px;
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 1;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at top, rgba(180, 10, 20, 0.10) 0%, transparent 70%),
+                radial-gradient(ellipse at bottom, rgba(0, 0, 0, 0.6) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ── Pluie ── */
+#rain {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.rain-line {
+    position: absolute;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, rgba(150, 160, 180, 0.15), transparent);
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100%); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(200%); opacity: 0; }
+}
+
+/* ── Coins ── */
+.corner {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    z-index: 10;
+    opacity: 0.4;
+    transition: opacity 0.3s;
+}
+
+.corner:hover { opacity: 0.9; }
+.corner-tl { top: 12px; left: 12px; border-top: 1px solid #c8102e; border-left: 1px solid #c8102e; }
+.corner-tr { top: 12px; right: 12px; border-top: 1px solid #c8102e; border-right: 1px solid #c8102e; }
+.corner-bl { bottom: 12px; left: 12px; border-bottom: 1px solid #c8102e; border-left: 1px solid #c8102e; }
+.corner-br { bottom: 12px; right: 12px; border-bottom: 1px solid #c8102e; border-right: 1px solid #c8102e; }
+
+/* ── Navigation ── */
+nav {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 3rem;
+    border-bottom: 1px solid rgba(200, 16, 46, 0.25);
+    background: rgba(10, 10, 15, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+.nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 0.12em;
+    color: #c8102e;
+    text-shadow: 0 0 20px rgba(200, 16, 46, 0.4);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #8a7a6a;
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    transition: color 0.2s, letter-spacing 0.2s;
+}
+
+.nav-links a:hover {
+    color: #e8dcc8;
+    letter-spacing: 0.28em;
+}
+
+.nav-links a.nav-active {
+    color: #e8dcc8;
+}
+
+/* ── Titres ── */
+.page-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.5rem, 7vw, 5.5rem);
+    letter-spacing: 0.06em;
+    color: #f0e6d0;
+    text-align: center;
+    padding: 2.5rem 2rem 0.5rem;
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.1s;
+}
+
+.page-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(to right, #c8102e, transparent);
+    margin: 0.6rem auto 0;
+}
+
+.page-sub {
+    text-align: center;
+    font-size: 0.62rem;
+    letter-spacing: 0.35em;
+    color: rgba(200, 16, 46, 0.6);
+    text-transform: uppercase;
+    margin-bottom: 2.5rem;
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.2s;
+}
+
+/* ── Grille des 3 cartes stats ── */
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 82%;
+    margin: 0 auto 2.8rem;
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.3s;
+}
+
+.stat-card {
+    position: relative;
+    background: var(--card-bg);
+    border: 1px solid rgba(200, 16, 46, 0.18);
+    border-radius: 4px;
+    padding: 1.6rem 1.4rem;
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.35s cubic-bezier(0.22, 0.68, 0, 1.2),
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+/* Bande rouge latérale (comme les cartes page 3) */
+.stat-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #c8102e, transparent);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.4s cubic-bezier(0.22, 0.68, 0, 1.2);
+}
+
+.stat-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at top left, rgba(200, 16, 46, 0.08), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s;
+    pointer-events: none;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px) scale(1.01);
+    border-color: rgba(200, 16, 46, 0.5);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(200, 16, 46, 0.35);
+}
+
+.stat-card:hover::before {
+    transform: scaleY(1);
+}
+
+.stat-card:hover::after {
+    opacity: 1;
+}
+
+.stat-label {
+    font-size: 0.57rem;
+    letter-spacing: 0.3em;
+    color: #7a6e60;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+    position: relative;
+    z-index: 2;
+}
+
+.stat-val {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    line-height: 1;
+    color: #c8102e;
+    position: relative;
+    z-index: 2;
+}
+
+.stat-val.cream { color: #f0e6d0; }
+.stat-val.red   { color: #c8102e; }
+.stat-val.green { color: var(--green); }
+
+/* ── Section titre (affaires) ── */
+.section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.2em;
+    color: #f0e6d0;
+    width: 82%;
+    margin: 0 auto 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(200, 16, 46, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.4s;
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    background: #c8102e;
+    border-radius: 1px;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* ── Liste des affaires (avec barres) ── */
+.case-list {
+    width: 82%;
+    margin: 0 auto 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.5s;
+}
+
+.loading-txt {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    color: #5a4e42;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+.case-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--card-bg);
+    border: 1px solid rgba(200, 16, 46, 0.15);
+    border-left: 3px solid rgba(200, 16, 46, 0.3);
+    border-radius: 4px;
+    padding: 0.9rem 1.4rem;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.case-row:hover {
+    border-color: rgba(200, 16, 46, 0.5);
+    transform: translateX(6px);
+}
+
+.case-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    color: rgba(200, 16, 46, 0.5);
+    letter-spacing: 0.1em;
+    min-width: 70px;
+}
+
+.case-name {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    color: #c8b89a;
+    flex: 1;
+    text-transform: uppercase;
+}
+
+.case-bar-wrap {
+    width: 180px;
+}
+
+.case-bar-bg {
+    height: 4px;
+    background: rgba(200, 16, 46, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.case-bar-fill {
+    height: 100%;
+    background: linear-gradient(to right, #c8102e, #ff4060);
+    border-radius: 2px;
+    width: 0%;
+    transition: width 1.2s cubic-bezier(0.22, 0.68, 0, 1.2);
+}
+
+.case-solve-count {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    color: #f0e6d0;
+    min-width: 45px;
+    text-align: right;
+    line-height: 1;
+}
+
+.case-solve-label {
+    font-size: 0.5rem;
+    letter-spacing: 0.18em;
+    color: #5a4e42;
+    text-transform: uppercase;
+    text-align: right;
+    display: block;
+}
+
+/* ── Bouton retour (identique page 3) ── */
+button[name="back"] {
+    display: inline-block;
+    position: relative;
+    background: transparent;
+    color: #e8dcc8;
+    font-family: 'Special Elite', cursive;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    padding: 10px 28px;
+    border: 1px solid rgba(200, 16, 46, 0.4);
+    border-radius: 2px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: color 0.3s, border-color 0.3s, box-shadow 0.3s;
+    z-index: 5;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+button[name="back"]::before {
+    content: '← ';
+}
+
+button[name="back"]:hover {
+    color: #fff;
+    border-color: rgba(200, 16, 46, 0.7);
+    box-shadow: 0 0 16px rgba(200, 16, 46, 0.2);
+}
+
+/* ── Animation fadeUp ── */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

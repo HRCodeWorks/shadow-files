@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case.css">
+        <script src="case5.js"></script>
+    </head>
+    <body data-case-id="5">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+                <div class="nav-logo">⬡ Shadow Files</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <div class="img-wrapper">
+            <img src="hospital.jpg" height="800" width="600" id="img-container">
+        </div>
+    <h2>Case 4: The Abandoned Asylum Files</h2>
+        <p class="txt">Once a bustling psychiatric hospital, now only rotting walls and old legends. But the truth is hidden in what remains. Decades ago, a patient vanished without a trace. The case went cold. Until now.</br>
+
+            Your mission: solve the case by answering three critical questions:</br>
+
+            <ul id="list">
+                <li>Who is responsible for the disappearance?</li>
+                <li>What was their motive?</li>
+                <li>What key piece of evidence proves it?</Li>
+            </ul>
+        </p>
+        <h2>Crime scene Report</h2>
+        <p class="txt">
+            <strong>Location:</strong> Eastgate Asylum – abandoned for 20 years. Crumbling hallways, collapsed roofs, mold-eaten records.</br></br>
+
+            <strong>Evidence Found:</strong>Patient file with missing pages. Blood-stained bedsheet. Staff logbook with redactions.</br></br>
+
+            <strong>Investigator’s Note:</strong> “Records are damaged but some staff logs hint at an internal cover-up.”</br></br>
+        </p>
+        <h2>Witness Statements</h2>
+        <p class="txt">
+            <strong>Dr. Evelyn Shaw (Psychiatrist):</strong> “Director Harris always acted like he knew more than he said. He had keys to everything.”</br></br>
+
+            <strong>Orderly Tom Price:</strong>“They moved Patient 14 at night with no paperwork. I heard arguing. Then silence.”</br></br>
+
+            <strong>Nurse Linda Coe:</strong>“Files went missing after Director Harris did his so-called ‘audit.’ He claimed it was to protect us from scandal.”</br></br>
+        </p>
+        <h2>Evidence Locker</h2>
+        <p class="txt">
+            <ul class="txt">
+                <li><strong>Staff Logbook:</strong>  Redacted pages. Entries stop on the night of Patient 14’s disappearance.</li>
+                <li><strong>Blood-Stained Bedsheet:</strong> DNA testing inconclusive due to age and contamination.</li>
+                <li><strong>Partial Patient File:</strong> Missing history. Notes read “uncooperative,” “violent,” “requires transfer.”</li>
+            </ul>
+        </p>
+        <h2>Submit Your Solution</h2>
+        <fieldset>
+            <legend>Who is responsible?</legend>
+                <label class="option"><input type="radio" name="q1" value="1">Director Harris</br></label>
+                <label class="option"><input type="radio" name="q1" value="2">Dr. Evelyn Shaw (Psychiatrist)</br></label>
+                <label class="option"><input type="radio" name="q1" value="3">Orderly Tom Price</br></label>
+                <label class="option"><input type="radio" name="q1" value="4">Nurse Linda Coe</br></label>
+                <label class="option"><input type="radio" name="q1" value="5">Unknown intruder (trespasser)</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What was their motive?</legend>
+                <label class="option"><input type="radio" name="q2" value="1">Cover-up to protect the asylum’s reputation / hide an unlawful transfer</br></label>
+                <label class="option"><input type="radio" name="q2" value="2">Financial gain from patient trafficking</br></label>
+                <label class="option"><input type="radio" name="q2" value="3">Revenge against a whistleblower</br></label>
+                <label class="option"><input type="radio" name="q2" value="4">Negligent mishandling that led to disappearance</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What key piece of evidence proves it?</legend>
+                <label class="option"><input type="radio" name="q3" value="1">The staff <strong> logbook </strong> redactions and missing entries on the nightof the disappearence</br></label>
+                <label class="option"><input type="radio" name="q3" value="2">The <strong> partial patient file </strong> with transfer notes</br></label>
+                <label class="option"><input type="radio" name="q3" value="3">The <strong> blood-stained bedsheet </strong></br></label>
+                <label class="option"><input type="radio" name="q3" value="4">The <strong> witness statements </Strong> alone</br></label>
+        </fieldset>
+        <button type="submit" id="sub" onclick="submit()"><strong>Submit Answers</strong></button>
+
+        <div id="overlay" >
+            <div id="result">
+                <h2 id="av"></h2>
+                <p id="note"></p>
+                <button id="back"></button>
+            </div>
+        </div>
+    </body>
+</html>

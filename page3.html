@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="page3.css">
+        <script src="page3.js" defer></script>
+    </head>
+    <body align="center">
+        <div id="rain"></div>
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+
+        <nav>
+            <div class="nav-logo">⬡ SHADOW FILES</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <h1>Available cases</h1>
+        <h2 id="nameafficher"></h2>
+        <button class="sf-btn" onclick="openStats()">
+            <span>&#128269; MY AREA</span>
+        </button>
+        <div class="container">
+            <div class="card" data-case="FILE #001">
+                <div class="card-border"></div>
+                <div class="card-glow"></div>
+                <h3>Case 1:<br>The Ember Lounge Arson</h3>
+                <p>Fire, betrayal, secrets buried under ash. Who struck the match?</p>
+                <button class="inv" onclick="window.location.href='case1.html'">▶ Investigate</button>
+                <span class="stamp">Classified</span>
+            </div>
+            <div class="card" data-case="FILE #002">
+                <div class="card-border"></div>
+                <div class="card-glow"></div>
+                <h3>Case 2:<br>The Vanished Wife</h3>
+                <p>Missing woman, suspicious home. The walls know something.</p>
+                <button class="inv" onclick="window.location.href='case2.html'">▶ Investigate</button>
+                <span class="stamp">Classified</span>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="card" data-case="FILE #003">
+                <div class="card-border"></div>
+                <div class="card-glow"></div>
+                <h3>Case 3:<br>The Jewelry Store Heist</h3>
+                <p>No forced entry. A single journal line. Too clean to be random.</p>
+                <button class="inv" onclick="window.location.href='case3.html'">▶ Investigate</button>
+                <span class="stamp">Classified</span>
+            </div>
+            <div class="card" data-case="FILE #004">
+                <div class="card-border"></div>
+                <div class="card-glow"></div>
+                <h3>Case 4:<br>Wrongly Accused</h3>
+                <p>Revisited case, buried evidence. The truth doesn't stay buried.</p>
+                <button class="inv" onclick="window.location.href='case4.html'">▶ Investigate</button>
+                <span class="stamp">Classified</span>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="card" data-case="FILE #005">
+                <div class="card-border"></div>
+                <div class="card-glow"></div>
+                <h3>Case 5:<br>The Abandoned Asylum Files</h3>
+                <p>Explore a forgotten psychiatric hospital and reopen a decades-old disappearance.</p>
+                <button class="inv" onclick="window.location.href='case5.html'">▶ Investigate</button>
+                <span class="stamp">Classified</span>
+            </div>
+            <div class="card" data-case="FILE #006">
+                <div class="card-border"></div>
+                <div class="card-glow"></div>
+                <h3>Case 6:<br>The Car Wash Auto Theft</h3>
+                <p>Multiple vehicles disappear under suspicious circumstances. Follow the water trail.</p>
+                <button class="inv" onclick="window.location.href='case6.html'">▶ Investigate</button>
+                <span class="stamp">Classified</span>
+            </div>
+        </div>
+        <button name="back" class="bt" onclick="window.location.href='page2.html'">Return to base</button>
+        <button name="logout" class="bt" onclick="logout()">🔴 LOGOUT</button>
+        <!-- POPUP STATS -->
+        <div class="overlay-stats" id="statsOverlay">
+            <div class="popup" id="statsPopup">
+            <button class="popup-close" onclick="closeStats()">&#x2715;</button>
+            <div id="statsContent">
+                <div class="loading-txt">Retrieving your file&hellip;</div>
+            </div>
+        </div>
+</div>
+
+    </body>
+</html>

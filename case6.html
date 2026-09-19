@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case.css">
+        <script src="case6.js"></script>
+    </head>
+    <body data-case-id="6">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+                <div class="nav-logo">⬡ Shadow Files</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <div class="img-wrapper">
+            <img src="auto.jpg" height="800" width="600" id="img-container">
+        </div>
+    <h2>Case 6: The Car Washed Auto Theft</h2>
+        <p class="txt">Over ten months, high-value vehicles vanished minutes after a deluxe wash at Cascade Suds. Insurance flagged a pattern, but no one could prove collusion. Five witnesses, seven suspects—and four culprits working together.</br>
+
+            Your mission: solve the case by answering three critical questions:</br>
+
+            <ul id="list">
+                <li>Which four people are in on it? (choose exactly 4)</li>
+                <li>What was their motive?</li>
+                <li>What key piece of evidence proves it?</Li>
+            </ul>
+        </p>
+        <h2>Witness Statements</h2>
+        <p class="txt">
+            <strong>Tanya Wells (Customer):</strong> “Attendant waved me to Lane 2 near the staff gate. I noticed a blue wristband.”</br></br>
+
+            <strong>Marco Ruiz (Cashier):</strong> “Supervisor handled a cash-only deluxe wash. Said the receipt printer was jammed.”</br></br>
+
+            <strong>Asha Patel (Neighbor):</strong>“Saw an unmarked flatbed idling by the alley on two Thursdays. Driver kept a hoodie up.”</br></br>
+
+            <strong>Officer Len Hart:</strong>“LPR trail dies under the Harbor Pkwy underpass each time. Looks like a tow assist or plate swap.”</br></br>
+
+            <strong>Darryl Cho (KeyCoder Tech):</strong>“A guy called ‘Nico’ subcontracted me twice at closing. Paid cash to program fobs curbside.”</br></br>
+
+        </p>
+        <h2>Evidence Locker</h2>
+        <p class="txt">
+            <ul class="txt">
+                <li><strong>CCTV – Exit Lane #2 (April):</strong>  SUV exits via staff gate; temp paper plate; attendant with blue wristband.</li>
+                <li><strong>Valet Tag Log:</strong> Tags 431–438 issued sequentially, but #435 appears twice months apart.</li>
+                <li><strong>Tow Yard Gate Log:</strong> After-hours entries match theft nights. Guest code 7713 used by “H. Petrov.”</li>
+                <li><strong>LPR Hit – Harbor Pkwy:</strong> Stolen sedan seen 17 min post-wash, following an unmarked flatbed.</li>
+                <li><strong>Timecards – Detail Crew:</strong>J. Kim early clock-outs on four theft nights despite closing duties pending.</li>
+                <li><strong>KeyCoder Invoice #7713: </strong>  Mobile key van billed on two theft days; customer name “Nico,” paid cash.</li>
+                <li><strong>Unmarked Flatbed Photo:</strong> Same dented fender across three months; plate frame removed.</li>
+                <li><strong>Shift Sheet – Supervisors:</strong>  N. Alvarez swapped to closing on six theft nights citing “staffing gaps.”</li>
+
+            </ul>
+        </p>
+        <h2>Submit Your Solution</h2>
+        <fieldset>
+            <legend>Who are the four culprits?</legend>
+                <label class="option"><input type="checkbox" name="q1" value="1">Nico Alvarez — Shift Supervisor</br></label>
+                <label class="option"><input type="checkbox" name="q1" value="2">Jade Kim — Detail Lead</br></label>
+                <label class="option"><input type="checkbox" name="q1" value="3">Leon “Hook” Petrov — Tow Driver (contract)</br></label>
+                <label class="option"><input type="checkbox" name="q1" value="4">Marla Quinn — Mobile Key Tech</br></label>
+                <label class="option"><input type="checkbox" name="q1" value="5">Eric Soto — Rookie Attendant</br></label>
+                <label class="option"><input type="checkbox" name="q1" value="6">Priya Nand — Assistant Manager</br></label>
+                <label class="option"><input type="checkbox" name="q1" value="7">Gus Marin — Security Guard (temp)</br></label>
+
+        </fieldset>
+        <fieldset>
+            <legend>Primary method</legend>
+                <label class="option"><input type="radio" name="q2" value="1">On-site key programming + unmarked flatbed tow</br></label>
+                <label class="option"><input type="radio" name="q2" value="2">Relay-attack from customer lot, no staff collusion</br></label>
+                <label class="option"><input type="radio" name="q2" value="3">VIN cloning at auction with fake seller IDs</br></label>
+                <label class="option"><input type="radio" name="q2" value="4">In-tunnel car swap using duplicate keys left in visor</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>Decisive linking evidence</legend>
+                <label class="option"><input type="radio" name="q3" value="1">Duplicate <strong>Valet Tag #435</strong> appearing across months</br></label>
+                <label class="option"><input type="radio" name="q3" value="2">Anonymous tip email</br></label>
+                <label class="option"><input type="radio" name="q3" value="3">Customer Yelp review</br></label>
+                <label class="option"><input type="radio" name="q3" value="4">Fuel receipts showing higher prices on Thursdays</br></label>
+        </fieldset>
+        <p style="margin-left:20%;">Hint: Cross-reference 7713, early clock-outs, and who controls keys/access.</p>
+        <button type="submit" id="sub" onclick="submit()"><strong>Submit Answers</strong></button>
+
+        <div id="overlay" >
+            <div id="result">
+                <h2 id="av"></h2>
+                <p id="note"></p>
+                <button id="back"></button>
+            </div>
+        </div>
+    </body>
+</html>

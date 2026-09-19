@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case.css">
+        <script src="case3.js"></script>
+    </head>
+    <body data-case-id="3">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+                <div class="nav-logo">⬡ Shadow Files</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <div class="img-wrapper">
+            <img src="dimond.jpg" height="800" width="600" id="img-container">
+        </div>
+        <h2>Case 3: The Jewelry Store Heist</h2>
+        <p class="txt">On September 12th, the upscale Midtown Jewelers was robbed just before closing. The owner was tied up in the back and a tray of rare diamonds was stolen. 
+            Investigators found no sign of forced entry. Four employees were working that night. One of them planned it.</br>
+
+            Your mission: Solve the case by answering three critical questions: </br>
+
+            <ul id="list">
+                <li>Who planned the heist?</li>
+                <li>What was their motive?</li>
+                <li>What key piece of evidence proves it?</Li>
+            </ul>
+        </p>
+        <h2>Crime Scene Report</h2>
+        <p class="txt">
+            <strong>Location:</strong> Midtown Jewelers – luxury retail store downtown.</br>
+
+            <strong>Entry:</strong> Front door, no forced entry. Alarm was disarmed.</br>
+
+            <strong>Time of Robbery:</strong> Estimated between 8:45–8:55 p.m.</br>
+
+            <strong>Owner Statement:</strong> Tied up with zip ties in the back. Heard one voice giving orders.</br>
+
+            <strong>Investigator’s Note:</strong> "Alarm code was used correctly. Likely an inside job. No fingerprints on the diamond tray, suggesting gloves."
+        </p>
+        <h2>Witness Statements</h2>
+        <p class="txt">
+            <strong>Amy Chen (Sales Associate):</strong> “We were about to close. I was in the back grabbing cleaning supplies. Heard the commotion and hid.”</br></br>
+
+            <strong>Carlos Rivera (Security Guard):</strong> “Patrolled as normal. Cameras went out for 5 minutes. When they came back, everyone was gone.”</br></br>
+
+            <strong>Lena Price (Manager):</strong> “I was counting the register. Carlos came to check in. Everything was fine. Then suddenly it went dark.”</br></br>
+
+            <strong>Derek Moore (Jeweler):</strong> “I stayed late to finish setting a ring. I heard shouting. I bolted. I didn't see anything.”</br></br>
+        </p>
+        <h2>Evidence Locker</h2>
+        <p class="txt">
+            <ul class="txt">
+                <li><strong>Alarm Log:</strong> Disarmed at 8:42 p.m. using Lena’s unique code.</li>
+                <li><strong>Security Footage:</strong> Shows Carlos at his desk. System cuts out at 8:43 p.m..</li>
+                <li><strong>Recovered Note:</strong> Crumpled note in the trash: "Meet after close. Split 50/50."</li>
+            </ul>
+        </p>
+        <h2>Submit Your Solution</h2>
+        <fieldset>
+            <legend>Who planned th heist?</legend>
+                <label class="option"><input type="radio" name="q1" value="1">Amy Chen (Sales Associate)</br></label>
+                <label class="option"><input type="radio" name="q1" value="2">Carlos Rivera (Security Guard)</br></label>
+                <label class="option"><input type="radio" name="q1" value="3">Lena Price (Manager)</br></label>
+                <label class="option"><input type="radio" name="q1" value="4">Derek Moore (Jeweler)</br></label>
+                <label class="option"><input type="radio" name="q1" value="5">Unknown masked robber</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What was their motive?</legend>
+                <label class="option"><input type="radio" name="q2" value="1">Insurance scam with the owner</br></label>
+                <label class="option"><input type="radio" name="q2" value="2">Jealousy over a relationship</br></label>
+                <label class="option"><input type="radio" name="q2" value="3">Anger over schedule/pay cuts</br></label>
+                <label class="option"><input type="radio" name="q2" value="4">Split the take 50/50 for money</br></label>
+                <label class="option"><input type="radio" name="q2" value="5">Forced by outside threats</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What key piece of evidence proves it?</legend>
+                <label class="option"><input type="radio" name="q3" value="1">The &nbsp <strong>alarm log</strong> &nbsp showing Lena’s code was used</br></label>
+                <label class="option"><input type="radio" name="q3" value="2">The &nbsp <strong>camera outage</strong> &nbsp at 8:43 p.m.</br></label>
+                <label class="option"><input type="radio" name="q3" value="3">The &nbsp <strong>owner’s statement</strong>&nbsp about one voice</br></label>
+                <label class="option"><input type="radio" name="q3" value="4">The &nbsp <strong>crumpled note</strong> &nbsp saying "Meet after close. Split 50/50."</br></label>
+        </fieldset>
+        <button type="submit" id="sub" onclick="submit()"><strong>Submit Answers</strong></button>
+
+        <div id="overlay" >
+            <div id="result">
+                <h2 id="av"></h2>
+                <p id="note"></p>
+                <button id="back"></button>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="Inscription.css">
+        <script src="Inscription.js" defer></script>
+    </head>
+    <body align="center">
+        <div id="rain"></div>
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+            <div class="nav-logo">⬡ SHADOW FILES</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+
+        <h1>Create Your Identity</h1>
+        <h1>Join the Shadow Files</h1>
+
+        <div class="box">
+            <span class="box-badge">NEW AGENT — REGISTRATION</span>
+            <form id="signupForm">
+                <h2>Enter your credentials to access the system.</h2>
+
+                <div class="input-group">
+                    <label for="name">Detective Name</label>
+                    <input type="text" id="name" placeholder="Enter your alias..." required>
+                </div>
+
+                <div class="input-group">
+                    <label for="mdp">Access Code 🔏</label>
+                    <input type="password" id="mdp" placeholder="Min. 8 chars, upper, number, symbol..."
+                        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#$!%*?&]).{8,}">
+                </div>
+
+                <div class="input-group">
+                    <label for="mdpc">Confirm Access Code 🔏</label>
+                    <input type="password" id="mdpc" placeholder="Repeat your code...">
+                </div>
+
+                <p id="error"></p>
+                <button type="submit" id="continue">▶ Create Agent Profile</button>
+            </form>
+        </div>
+
+        <button type="button" id="goBack" onclick="goBack()">← Leave the Scene</button>
+    </body>
+</html>

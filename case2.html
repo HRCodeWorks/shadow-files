@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case2.css">
+    </head>
+</html><!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case.css">
+        <script src="case2.js"></script>
+    </head>
+    <body data-case-id="2">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+                <div class="nav-logo">⬡ Shadow Files</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <div class="img-wrapper">
+            <img src="forest.jpg" height="800" width="600" id="img-container">
+        </div>
+    <h2>Case 2: The Vanished Wife</h2>
+        <p class="txt">On a quiet autumn evening, a woman vanished from her home with no signs of struggle. No forced entry. No known enemies. Just a mystery—and one confused husband.</br>
+
+            Your mission: Solve the case by answering three critical questions: </br>
+
+            <ul id="list">
+                <li>Who is responsible for her disappearance?</li>
+                <li>What was their motive?</li>
+                <li>What key piece of evidence proves it?</Li>
+            </ul>
+        </p>
+        <h2>Witness Statements</h2>
+        <p class="txt">
+            <strong>Husband (Daniel Moore):</strong> “We were arguing about her sister’s accusations. I went for a walk to cool off. When I came back, she was gone.”</br></br>
+
+            <strong>Sister (Lana Harris):</strong> “He was controlling. She told me that she felt unsafe. I should’ve done something sooner.”</br></br>
+
+            <strong>Neighbor:</strong> “I saw someone leaving their house that night—wearing a hoodie. It didn’t look like Daniel.”</br></br>
+        </p>
+        <h2>Evidence Locker</h2>
+        <p class="txt">
+            <ul class="txt">
+                <li><strong>Security Footage:</strong> Shows a hooded figure leaving through the back gate at 10:43 PM.</li>
+                <li><strong>Phone Records:</strong> Multiple calls between Lana and the missing woman leading up to her disappearance.</li>
+                <li><strong>Journal Entry:</strong> “If anything happens to me, look at Lana.”</li>
+            </ul>
+        </p>
+        <h2>Submit Your Solution</h2>
+        <fieldset>
+            <legend>Who is responsible?</legend>
+                <label class="option"><input type="radio" name="q1" value="1">Daniel Moore (Husband)</br></label>
+                <label class="option"><input type="radio" name="q1" value="2">Lana Harris (Sister)</br></label>
+                <label class="option"><input type="radio" name="q1" value="3">Unknown Neighbor in hoodie</br></label>
+                <label class="option"><input type="radio" name="q1" value="4">The missing woman staged her own disappearance</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What was their motive?</legend>
+                <label class="option"><input type="radio" name="q2" value="1">Inheritance/financial gain</br></label>
+                <label class="option"><input type="radio" name="q2" value="2">To frame Daniel after the argument</br></label>
+                <label class="option"><input type="radio" name="q2" value="3">Jealousy and control over her sister’s life</br></label>
+                <label class="option"><input type="radio" name="q2" value="4">Help the woman escape secretly</br></label>
+                <label class="option"><input type="radio" name="q2" value="5">Random opportunistic act</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What key piece of evidence proves it?</legend>
+                <label class="option"><input type="radio" name="q3" value="1">The &nbsp <strong>argument</strong> &nbsp between Daniel and his wife</br></label>
+                <label class="option"><input type="radio" name="q3" value="2">The &nbsp <strong>journal entry</strong> &nbsp :“If anything happens to me, look at Lana.”</br></label>
+                <label class="option"><input type="radio" name="q3" value="3">The &nbsp <strong>security footage</strong>&nbsp of a hooded figure</br></label>
+                <label class="option"><input type="radio" name="q3" value="4">The &nbsp <strong>phone records</strong> &nbsp with multiple calls</br></label>
+        </fieldset>
+        <button type="submit" id="sub" onclick="submit()"><strong>Submit Answers</strong></button>
+
+        <div id="overlay" >
+            <div id="result">
+                <h2 id="av"></h2>
+                <p id="note"></p>
+                <button id="back"></button>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shadow Files</title>
+        <link rel="stylesheet" href="case.css">
+        <script src="case4.js"></script>
+    </head>
+    <body data-case-id="4">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+        <nav>
+                <div class="nav-logo">⬡ Shadow Files</div>
+            <ul class="nav-links">
+                <li><a href="page1.html">Home</a></li>
+                <li><a href="page2.html">Login</a></li>
+                <li><a href="page3.html">Cases</a></li>
+                <li><a href="page4.html">Stats</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+        <div class="img-wrapper">
+            <img src="prison.jpg" height="800" width="600" id="img-container">
+        </div>
+    <h2>Case 4: Wrongly Accused</h2>
+        <p class="txt">A man sits behind bars for a murder he didn’t commit—or so he claims. As new evidence emerges, it’s up to you to reopen the case,
+             sort truth from lies, and bring justice where the system failed.</br>
+
+            Your mission: Reinvestigate the case and answer three key questions: </br>
+
+            <ul id="list">
+                <li>Who actually committed the crime?</li>
+                <li>What was their motive?</li>
+                <li>What key piece of evidence proves it?</Li>
+            </ul>
+        </p>
+        <h2>Witness Statements</h2>
+        <p class="txt">
+            <strong>Tina Lopez:</strong> “Heard shouting. Thought it was my boyfriend.”</br></br>
+
+            <strong>Ron Dillon:</strong> “Saw a man in a hoodie leaving around 11. Not Devon.”</br></br>
+
+            <strong>Elise Tran:</strong> “Timeline never fit. Devon was seen on traffic cam at 10:55.”</br></br>
+        </p>
+        <h2>Evidence Locker</h2>
+        <p class="txt">
+            <ul class="txt">
+                <li><strong>Anonymous Letter:</strong> “You got the wrong man.”</li>
+                <li><strong>Surveillance Footage:</strong> Blurry image of hooded man entering Unit 4B.</li>
+                <li><strong>Voicemail:</strong> “He said he’d kill me if I told.”</li>
+            </ul>
+        </p>
+        <h2>Submit Your Solution</h2>
+        <fieldset>
+            <legend>Who is responsible?</legend>
+                <label class="option"><input type="radio" name="q1" value="1">Devon (the boyfriend)</br></label>
+                <label class="option"><input type="radio" name="q1" value="2">Tina Lopez (witness)</br></label>
+                <label class="option"><input type="radio" name="q1" value="3">A random neighbor</br></label>
+                <label class="option"><input type="radio" name="q1" value="4">The unknown hooded man seen on surveillance</br></label>
+                <label class="option"><input type="radio" name="q1" value="5">Unknown / can’t be determined</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What was their motive?</legend>
+                <label class="option"><input type="radio" name="q2" value="1">Frame Devon</br></label>
+                <label class="option"><input type="radio" name="q2" value="2">Silence the victim to prevent exposure</br></label>
+                <label class="option"><input type="radio" name="q2" value="3">Robbery gone wrong</br></label>
+                <label class="option"><input type="radio" name="q2" value="4">Jealousy</br></label>
+                <label class="option"><input type="radio" name="q2" value="5">Random violence</br></label>
+        </fieldset>
+        <fieldset>
+            <legend>What key piece of evidence proves it?</legend>
+                <label class="option"><input type="radio" name="q3" value="1">The threatening &nbsp <strong>voicemail</strong></br></label>
+                <label class="option"><input type="radio" name="q3" value="2">The &nbsp <strong>anonymous letter</strong> &nbsp saying “You got the wrong man.”</br></label>
+                <label class="option"><input type="radio" name="q3" value="3">The &nbsp <strong>surveillance footage</strong>&nbsp of the hooded man</br></label>
+                <label class="option"><input type="radio" name="q3" value="4">Tina’s statement</br></label>
+        </fieldset>
+        <button type="submit" id="sub" onclick="submit()"><strong>Submit Answers</strong></button>
+
+        <div id="overlay" >
+            <div id="result">
+                <h2 id="av"></h2>
+                <p id="note"></p>
+                <button id="back"></button>
+            </div>
+        </div>
+    </body>
+</html>
