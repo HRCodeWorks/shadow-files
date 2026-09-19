@@ -1,7 +1,7 @@
 # shadow-files
 a detective web application where players step into the role of an investigator, read through crime scene reports, witness statements and evidence lockers, then solve each case.
 
-## Colaborators
+## Collaborators
 - Roua Dridi
 - Hiba bhiri
 
